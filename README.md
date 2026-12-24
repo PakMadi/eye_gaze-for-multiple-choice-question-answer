@@ -1,9 +1,5 @@
-# eye_gaze-for-multiple-choice-question-answer
 # Eye Gaze & Head Pose Based Hands-Free Exam Controller
 
-\<p align="center">   \<strong>A Computer Vision-Based Assistive System for Hands-Free Multiple Choice Interaction\</strong> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv](https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv)" />   \<img src="[https://img.shields.io/badge/MediaPipe-Face%20Landmarker-orange](https://img.shields.io/badge/MediaPipe-Face%20Landmarker-orange)" />   \<img src="[https://img.shields.io/badge/Project-Computer%20Vision-purple](https://img.shields.io/badge/Project-Computer%20Vision-purple)" /> \</p>
 
 ## Overview
 
