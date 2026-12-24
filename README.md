@@ -251,11 +251,6 @@ Potential improvements include:
 - OpenCV for real-time image processing.
 - The Python open-source ecosystem.
 
----
-
-\<p align="center">
-&#x20; \<strong>Computer Vision Project | Universitas Brawijaya\</strong>
-\</p>
 
 \<p align="center">
 &#x20; Human-Computer Interaction & Assistive Technology
